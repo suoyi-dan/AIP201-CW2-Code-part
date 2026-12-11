@@ -1,0 +1,34 @@
+{
+  "intent": "Compare validation learning dynamics and breed-level transfer behavior.",
+  "learning_curves": {
+    "n": "three training seeds, same frozen split",
+    "center": "mean",
+    "band": "sample SD, not confidence interval",
+    "all_epochs_included": true
+  },
+  "breed_scatter": {
+    "n": "all 37 breeds",
+    "seed": 42,
+    "reference_line": "equal accuracy",
+    "all_classes_included": true
+  },
+  "statistical_test": "Tables: exact paired McNemar on 3661 unique test images; one prespecified comparison, no multiplicity correction.",
+  "source_traceability": [
+    "results/figure_learning_source.csv",
+    "results/per_class_seed42.csv"
+  ],
+  "exports": "vector PDF with embedded TrueType fonts and 300 dpi PNG",
+  "style_source": "LineTrend inspected; param inheritance because fixed unequal-duration histories do not match five-step asset.",
+  "rendered_visual_review": "All five final Overleaf PDF pages inspected; body ends on page 4 and references occupy page 5.",
+  "all_pages_visually_inspected": true,
+  "total_pages": 5,
+  "body_pages": 4,
+  "references_pages": 1,
+  "layout_revision": "Default IEEE title, author and abstract typography restored for coursework template compliance; grouped equations internally left-aligned and centered as blocks; double-column four-panel figure retained.",
+  "body_font_and_margins": "retained from supplied IEEE class",
+  "title_style": "Default IEEEtran journal title typography",
+  "latex_compilation_verified": true,
+  "english_only_verified": true,
+  "conversational_ai_prompt_phrase_scan": "passed",
+  "overleaf_compilation_verified": true
+}

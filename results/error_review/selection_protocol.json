@@ -1,0 +1,7 @@
+{
+  "model": "frozen_seed42",
+  "n_audited": 20,
+  "protocol": "Ten cat and ten dog errors sampled at evenly spaced confidence ranks, with name tie-breaking.",
+  "scope": "Qualitative audit deliberately balanced by species; category frequencies describe these cases, not all test errors.",
+  "explanation_scope": "Class maps decompose logits spatially; coarse maps are not causal evidence."
+}

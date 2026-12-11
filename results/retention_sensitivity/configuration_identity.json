@@ -1,0 +1,9 @@
+{
+  "model_code_identical": true,
+  "training_engine_identical_except_variant_metadata": true,
+  "evaluation_code_identical": true,
+  "unique_test_manifest_identical": true,
+  "class_mapping_identical": true,
+  "original_submission_sha256": "ad96d9b1efe620ded0deeab874b8c6f58068cb5424d63784180c134dd43cd623",
+  "original_submission_bytes": 270062160
+}

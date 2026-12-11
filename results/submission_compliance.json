@@ -1,0 +1,26 @@
+{
+  "review_date": "2026-12-11",
+  "technical_requirements": {
+    "T0": "119-word abstract names the task, both methods and main results.",
+    "T1": "Track A, RGB-to-37-class task, motivation, both strategies, contribution, four discussed prior works.",
+    "T2": "Raw archive sizes/formats, safe member extraction, label parsing, image repair, grouped split seed, normalization values, Dataset, subset and class statistics.",
+    "T3": "Explicit scratch ResNet-18 differs from CW1; official ImageNet-1K V1 frozen backbone, layer4, global pooling and 512-to-37 head; configuration and matched/unmatched variables.",
+    "T4": "Test table, three-seed mean/sample SD, paired significance and bootstrap; 20 categorized mistakes; species and breed evidence; targeted improvement; deployment shift and scaling.",
+    "T5": "Findings, constructive observations, honest limitation and future work.",
+    "Code": "Both methods supplied; 12 complete checkpoints strictly loaded; exactly one standalone inference Notebook successfully executed from Code; sample and exact README command supplied.",
+    "Format": "Supplied unmodified IEEEtran class/style; default title and abstract typography restored; four body pages and one references page; all figures/tables numbered, captioned and referenced.",
+    "Naming": "AIP201TC-CW2-2472579.zip matches required AIP201TC-CW2-YOUR_ID.zip. Internal report and module filenames have no mandated naming pattern in the brief."
+  },
+  "english_scan": {
+    "readable_files": 181,
+    "chinese_hits": [],
+    "conversational_prompt_hits": [],
+    "personal_absolute_paths": []
+  },
+  "overleaf_compilation": "Verified on Overleaf; downloaded pdfTeX output inspected across all five pages.",
+  "original_cw_model_disclosure_requirement": {
+    "explicit_model_name_or_version_declaration_required_by_brief": false,
+    "prescribed_declaration_format_in_brief": false,
+    "ai_declaration_added_to_submission": false
+  }
+}

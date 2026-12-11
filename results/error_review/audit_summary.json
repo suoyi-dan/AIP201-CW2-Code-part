@@ -1,0 +1,12 @@
+{
+  "n_reviewed": 20,
+  "category_counts": {
+    "atypical_pose": 4,
+    "fine_grained_similarity": 7,
+    "crop_loss": 6,
+    "juvenile_appearance": 2,
+    "small_subject_context": 1
+  },
+  "review_method": "Direct visual inspection of all originals, center crops and coarse predicted-class contribution maps. Labels are not changed.",
+  "scope": "Qualitative species-balanced audit; not population failure prevalence."
+}

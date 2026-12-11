@@ -1,0 +1,17 @@
+{
+  "method": "scratch",
+  "accuracy_mean": 0.5259380394294539,
+  "accuracy_std": 0.017507915519377602,
+  "macro_f1_mean": 0.5186168385801602,
+  "macro_f1_std": 0.01904421537082634,
+  "unique_accuracy_mean": 0.525994719111354,
+  "unique_accuracy_std": 0.017295628705308635,
+  "unique_macro_f1_mean": 0.5186629267510849,
+  "unique_macro_f1_std": 0.01889215215039079,
+  "cat_accuracy_mean": 0.5269089884474499,
+  "cat_accuracy_std": 0.04462022856719969,
+  "dog_accuracy_mean": 0.5254759989273264,
+  "dog_accuracy_std": 0.004644813106915741,
+  "training_seconds_mean": 844.3360474988198,
+  "training_seconds_std": 4.3855881510198955
+}

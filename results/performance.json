@@ -1,0 +1,26 @@
+{
+  "scratch": {
+    "method": "scratch",
+    "device": "cuda",
+    "batch_size": 1,
+    "warmup_repeats": 10,
+    "forward_repeats": 100,
+    "forward_median_ms": 3.2786503434181213,
+    "forward_mean_ms": 3.276724023744464,
+    "forward_std_ms": 0.926048374786931,
+    "image_read_preprocess_and_forward_median_ms": 6.445050239562988,
+    "checkpoint_loading_excluded": true
+  },
+  "frozen": {
+    "method": "frozen",
+    "device": "cuda",
+    "batch_size": 1,
+    "warmup_repeats": 10,
+    "forward_repeats": 100,
+    "forward_median_ms": 3.6152503453195095,
+    "forward_mean_ms": 3.528000945225358,
+    "forward_std_ms": 1.0660131520713596,
+    "image_read_preprocess_and_forward_median_ms": 6.823099683970213,
+    "checkpoint_loading_excluded": true
+  }
+}

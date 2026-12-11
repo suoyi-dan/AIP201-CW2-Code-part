@@ -1,0 +1,60 @@
+{
+  "frozen_seed42_total_errors": 380,
+  "cat_errors": 201,
+  "dog_errors": 179,
+  "bully_type_n_test": 289,
+  "bully_type_n_errors": 85,
+  "bully_type_error_fraction_of_dog_errors": 0.4748603351955307,
+  "most_common_directed_confusions": [
+    {
+      "true_class": "american_pit_bull_terrier",
+      "pred_class": "staffordshire_bull_terrier",
+      "n": 25
+    },
+    {
+      "true_class": "Egyptian_Mau",
+      "pred_class": "Bengal",
+      "n": 18
+    },
+    {
+      "true_class": "Ragdoll",
+      "pred_class": "Birman",
+      "n": 17
+    },
+    {
+      "true_class": "Maine_Coon",
+      "pred_class": "Bengal",
+      "n": 16
+    },
+    {
+      "true_class": "Birman",
+      "pred_class": "Ragdoll",
+      "n": 13
+    },
+    {
+      "true_class": "Russian_Blue",
+      "pred_class": "British_Shorthair",
+      "n": 13
+    },
+    {
+      "true_class": "Abyssinian",
+      "pred_class": "Bengal",
+      "n": 12
+    },
+    {
+      "true_class": "american_pit_bull_terrier",
+      "pred_class": "american_bulldog",
+      "n": 12
+    },
+    {
+      "true_class": "staffordshire_bull_terrier",
+      "pred_class": "american_pit_bull_terrier",
+      "n": 10
+    },
+    {
+      "true_class": "staffordshire_bull_terrier",
+      "pred_class": "american_bulldog",
+      "n": 10
+    }
+  ]
+}

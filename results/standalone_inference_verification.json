@@ -1,0 +1,16 @@
+[
+  {
+    "method": "scratch",
+    "fresh_kernel": true,
+    "working_directory": "submission/Code",
+    "output": "PyTorch: 2.7.0+cu126 | torchvision: 0.22.0+cu126\nUsing device: cpu\nPredicted breed: Abyssinian | confidence: 99.9%\nConfidence is the model softmax score, not a calibrated probability of correctness.\n",
+    "stderr": false
+  },
+  {
+    "method": "frozen",
+    "fresh_kernel": true,
+    "working_directory": "submission/Code",
+    "output": "PyTorch: 2.7.0+cu126 | torchvision: 0.22.0+cu126\nUsing device: cuda\nPredicted breed: Abyssinian | confidence: 99.6%\nConfidence is the model softmax score, not a calibrated probability of correctness.\n",
+    "stderr": false
+  }
+]

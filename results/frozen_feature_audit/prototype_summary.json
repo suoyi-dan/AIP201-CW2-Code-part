@@ -1,0 +1,9 @@
+{
+  "n_errors": 380,
+  "fraction_errors_closer_to_predicted_prototype": 0.6894736842105263,
+  "prototypes_built_from": "training split only; deterministic evaluation preprocessing",
+  "mean_true_cosine_errors": 0.8343604120768999,
+  "mean_pred_cosine_errors": 0.8460570995744906,
+  "cat_within_species_prototype_mean_cosine": 0.8892951174215837,
+  "dog_within_species_prototype_mean_cosine": 0.7523290956020355
+}

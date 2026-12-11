@@ -1,0 +1,15 @@
+{
+  "revision": "candidate-retention sensitivity added",
+  "all_english": true,
+  "no_personal_paths_in_text": true,
+  "body_pages": 4,
+  "reference_pages": 1,
+  "abstract_words": 119,
+  "standalone_comparison_fresh_kernel_passed": true,
+  "exactly_one_inference_notebook": true,
+  "sensitivity_checkpoints": 6,
+  "total_checkpoints": 12,
+  "report_visual_review": "all five pages passed",
+  "original_main_checkpoints_preserved": true,
+  "portability_revision": "Entry notebook path discovery, current-Python notebook execution, full input hashes, isolated rerun outputs and pinned verified dependencies."
+}

@@ -1,0 +1,47 @@
+{
+  "checkpoint_count": 12,
+  "results": [
+    {
+      "variant": "keep_11",
+      "method": "scratch",
+      "accuracy_percent": 55.619151449077854,
+      "sample_sd_percent": 1.7195389199048259,
+      "checkpoints_strictly_loaded": 3
+    },
+    {
+      "variant": "keep_11",
+      "method": "frozen",
+      "accuracy_percent": 89.6883801217407,
+      "sample_sd_percent": 0.07867951338097688,
+      "checkpoints_strictly_loaded": 3
+    },
+    {
+      "variant": "delete_11",
+      "method": "scratch",
+      "accuracy_percent": 52.59380394294539,
+      "sample_sd_percent": 1.7507915519377601,
+      "checkpoints_strictly_loaded": 3
+    },
+    {
+      "variant": "delete_11",
+      "method": "frozen",
+      "accuracy_percent": 89.49759244117381,
+      "sample_sd_percent": 0.4136477673419581,
+      "checkpoints_strictly_loaded": 3
+    }
+  ],
+  "validation_test_identical_between_variants": true,
+  "active_training_images_removed": 8,
+  "cross_split_identifier_hash_group_overlap": false,
+  "audited_mistakes": 20,
+  "audit_categories": {
+    "atypical_pose": 4,
+    "fine_grained_similarity": 7,
+    "crop_loss": 6,
+    "juvenile_appearance": 2,
+    "small_subject_context": 1
+  },
+  "inference_notebooks": [
+    "inference.ipynb"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "primary_seed": 42,
+  "exact_mcnemar_n_unique": 3661,
+  "scratch_only_correct_unique": 109,
+  "frozen_only_correct_unique": 1283,
+  "exact_mcnemar_two_sided_p": 8.257756404351527e-255,
+  "full_test_accuracy_gain": 0.3205233033524121,
+  "full_test_gain_cluster_bootstrap_95ci": [
+    0.3035178620125443,
+    0.33724617629637765
+  ],
+  "photo_groups": 3661,
+  "bootstrap_repeats": 10000,
+  "bootstrap_seed": 2026,
+  "inference_scope": "Conditional on the fixed split and seed-42 fitted models; photo groups resampled jointly."
+}

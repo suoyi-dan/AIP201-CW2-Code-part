@@ -1,0 +1,26 @@
+{
+  "scratch": {
+    "comparison": "delete_11 minus keep_11; exploratory seed-42 comparison",
+    "keep_only_correct_unique": 701,
+    "delete_only_correct_unique": 446,
+    "exact_mcnemar_two_sided_p": 5.0550492088124746e-14,
+    "full_test_accuracy_gain": -0.07004633415099482,
+    "full_test_gain_cluster_bootstrap_95ci": [
+      -0.0880108991825613,
+      -0.05255955510891171
+    ],
+    "inference_scope": "Conditional on the fixed split and seed-42 fitted models; photo groups resampled jointly."
+  },
+  "frozen": {
+    "comparison": "delete_11 minus keep_11; exploratory seed-42 comparison",
+    "keep_only_correct_unique": 79,
+    "delete_only_correct_unique": 60,
+    "exact_mcnemar_two_sided_p": 0.12652294497263647,
+    "full_test_accuracy_gain": -0.005178522758244753,
+    "full_test_gain_cluster_bootstrap_95ci": [
+      -0.011453504226888464,
+      0.0010902153175252113
+    ],
+    "inference_scope": "Conditional on the fixed split and seed-42 fitted models; photo groups resampled jointly."
+  }
+}

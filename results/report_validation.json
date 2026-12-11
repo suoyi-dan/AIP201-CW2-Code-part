@@ -1,0 +1,31 @@
+{
+  "abstract_words": 119,
+  "first_person": "singular",
+  "template": "supplied unmodified IEEEtran.cls, journal mode; default title, author and abstract typography; body font and margins retained",
+  "data_sources": [
+    "run_summary.csv",
+    "paired_statistics.json",
+    "error_review/audit_20_cases.csv",
+    "performance.json"
+  ],
+  "no_placeholders": true,
+  "total_pages": 5,
+  "body_pages": 4,
+  "reference_pages": 1,
+  "all_pages_visually_inspected": true,
+  "english_only": true,
+  "latex_compilation": true,
+  "overleaf_compilation": true,
+  "conclusion_entirely_on_page_4": true,
+  "page_5_references_only": true,
+  "displayed_equations": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "inline_prose_math": false,
+  "equations_alignment": "Formula rows internally left-aligned, groups centered; numbers at the right margin.",
+  "template_typography": "Default IEEEtran title, author and abstract; original body font and margins."
+}
