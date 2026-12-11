@@ -1,0 +1,60 @@
+{
+  "frozen_seed42_total_errors": 399,
+  "cat_errors": 218,
+  "dog_errors": 181,
+  "bully_type_n_test": 289,
+  "bully_type_n_errors": 81,
+  "bully_type_error_fraction_of_dog_errors": 0.44751381215469616,
+  "most_common_directed_confusions": [
+    {
+      "true_class": "Birman",
+      "pred_class": "Ragdoll",
+      "n": 25
+    },
+    {
+      "true_class": "american_pit_bull_terrier",
+      "pred_class": "staffordshire_bull_terrier",
+      "n": 21
+    },
+    {
+      "true_class": "american_pit_bull_terrier",
+      "pred_class": "american_bulldog",
+      "n": 17
+    },
+    {
+      "true_class": "Egyptian_Mau",
+      "pred_class": "Bengal",
+      "n": 14
+    },
+    {
+      "true_class": "Maine_Coon",
+      "pred_class": "Ragdoll",
+      "n": 13
+    },
+    {
+      "true_class": "Ragdoll",
+      "pred_class": "Birman",
+      "n": 13
+    },
+    {
+      "true_class": "Sphynx",
+      "pred_class": "chihuahua",
+      "n": 13
+    },
+    {
+      "true_class": "staffordshire_bull_terrier",
+      "pred_class": "american_pit_bull_terrier",
+      "n": 12
+    },
+    {
+      "true_class": "staffordshire_bull_terrier",
+      "pred_class": "american_bulldog",
+      "n": 12
+    },
+    {
+      "true_class": "Maine_Coon",
+      "pred_class": "Bengal",
+      "n": 11
+    }
+  ]
+}

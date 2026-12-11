@@ -1,0 +1,41 @@
+{
+  "executed_notebooks": [
+    {
+      "notebook": "delete_11_comparison.ipynb",
+      "errors": [],
+      "stderr_outputs": []
+    },
+    {
+      "notebook": "frozen_seed42.ipynb",
+      "errors": [],
+      "stderr_outputs": []
+    },
+    {
+      "notebook": "frozen_seed43.ipynb",
+      "errors": [],
+      "stderr_outputs": []
+    },
+    {
+      "notebook": "frozen_seed44.ipynb",
+      "errors": [],
+      "stderr_outputs": []
+    },
+    {
+      "notebook": "scratch_seed42.ipynb",
+      "errors": [],
+      "stderr_outputs": []
+    },
+    {
+      "notebook": "scratch_seed43.ipynb",
+      "errors": [],
+      "stderr_outputs": []
+    },
+    {
+      "notebook": "scratch_seed44.ipynb",
+      "errors": [],
+      "stderr_outputs": []
+    }
+  ],
+  "original_submission_hash_unchanged": true,
+  "new_submission_created": false
+}

@@ -1,0 +1,7 @@
+{
+  "dataset": "Oxford-IIIT Pet",
+  "name": "Abyssinian_1",
+  "original_split": "train",
+  "true_breed": "Abyssinian",
+  "sha256": "2533197401eebe9410ea4d063f86c43fbd2666f3e8165a38aca155c0d09c21be"
+}

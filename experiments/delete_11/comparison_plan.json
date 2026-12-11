@@ -1,0 +1,47 @@
+{
+  "comparison": "delete_11 versus completed keep_11; no test-based configuration changes",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "scratch_epochs": 60,
+  "frozen_epochs": 30,
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "checkpoint_selection": "minimum validation cross entropy; earliest tie",
+  "data_membership_checks": {
+    "train": {
+      "keep_11": 2922,
+      "delete_11": 2914,
+      "removed_names": [
+        "Abyssinian_34",
+        "Abyssinian_82",
+        "Egyptian_Mau_129",
+        "Egyptian_Mau_145",
+        "Egyptian_Mau_177",
+        "Egyptian_Mau_191",
+        "staffordshire_bull_terrier_2",
+        "staffordshire_bull_terrier_22"
+      ]
+    },
+    "val": {
+      "keep_11": 730,
+      "delete_11": 730,
+      "removed_names": []
+    },
+    "test": {
+      "keep_11": 3669,
+      "delete_11": 3669,
+      "removed_names": []
+    }
+  },
+  "source_notebook_sha256": {
+    "01_train_scratch.ipynb": "7043f13e7f1eb6a72e9ae50ac50740a98ed0601901452b3867a021dde0ef0d60",
+    "02_train_frozen.ipynb": "9510686d891534fa627bddde5ecdd1c21e0b88b29fb0c146e6e2d2ef07ab2a95"
+  },
+  "changes": "Only dataset root/count checks/data_variant metadata differ. Architecture, transforms, training and selection unchanged.",
+  "existing_submission_unchanged": true
+}

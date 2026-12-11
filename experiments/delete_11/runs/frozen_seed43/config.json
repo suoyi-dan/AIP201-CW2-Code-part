@@ -1,0 +1,252 @@
+{
+  "format_version": 1,
+  "architecture": "resnet18_basicblock_2_2_2_2",
+  "config": {
+    "method": "frozen",
+    "seed": 43,
+    "epochs": 30,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "cpu_threads": 2
+  },
+  "classes": [
+    {
+      "label": 0,
+      "breed": "Abyssinian",
+      "species": 1
+    },
+    {
+      "label": 1,
+      "breed": "american_bulldog",
+      "species": 2
+    },
+    {
+      "label": 2,
+      "breed": "american_pit_bull_terrier",
+      "species": 2
+    },
+    {
+      "label": 3,
+      "breed": "basset_hound",
+      "species": 2
+    },
+    {
+      "label": 4,
+      "breed": "beagle",
+      "species": 2
+    },
+    {
+      "label": 5,
+      "breed": "Bengal",
+      "species": 1
+    },
+    {
+      "label": 6,
+      "breed": "Birman",
+      "species": 1
+    },
+    {
+      "label": 7,
+      "breed": "Bombay",
+      "species": 1
+    },
+    {
+      "label": 8,
+      "breed": "boxer",
+      "species": 2
+    },
+    {
+      "label": 9,
+      "breed": "British_Shorthair",
+      "species": 1
+    },
+    {
+      "label": 10,
+      "breed": "chihuahua",
+      "species": 2
+    },
+    {
+      "label": 11,
+      "breed": "Egyptian_Mau",
+      "species": 1
+    },
+    {
+      "label": 12,
+      "breed": "english_cocker_spaniel",
+      "species": 2
+    },
+    {
+      "label": 13,
+      "breed": "english_setter",
+      "species": 2
+    },
+    {
+      "label": 14,
+      "breed": "german_shorthaired",
+      "species": 2
+    },
+    {
+      "label": 15,
+      "breed": "great_pyrenees",
+      "species": 2
+    },
+    {
+      "label": 16,
+      "breed": "havanese",
+      "species": 2
+    },
+    {
+      "label": 17,
+      "breed": "japanese_chin",
+      "species": 2
+    },
+    {
+      "label": 18,
+      "breed": "keeshond",
+      "species": 2
+    },
+    {
+      "label": 19,
+      "breed": "leonberger",
+      "species": 2
+    },
+    {
+      "label": 20,
+      "breed": "Maine_Coon",
+      "species": 1
+    },
+    {
+      "label": 21,
+      "breed": "miniature_pinscher",
+      "species": 2
+    },
+    {
+      "label": 22,
+      "breed": "newfoundland",
+      "species": 2
+    },
+    {
+      "label": 23,
+      "breed": "Persian",
+      "species": 1
+    },
+    {
+      "label": 24,
+      "breed": "pomeranian",
+      "species": 2
+    },
+    {
+      "label": 25,
+      "breed": "pug",
+      "species": 2
+    },
+    {
+      "label": 26,
+      "breed": "Ragdoll",
+      "species": 1
+    },
+    {
+      "label": 27,
+      "breed": "Russian_Blue",
+      "species": 1
+    },
+    {
+      "label": 28,
+      "breed": "saint_bernard",
+      "species": 2
+    },
+    {
+      "label": 29,
+      "breed": "samoyed",
+      "species": 2
+    },
+    {
+      "label": 30,
+      "breed": "scottish_terrier",
+      "species": 2
+    },
+    {
+      "label": 31,
+      "breed": "shiba_inu",
+      "species": 2
+    },
+    {
+      "label": 32,
+      "breed": "Siamese",
+      "species": 1
+    },
+    {
+      "label": 33,
+      "breed": "Sphynx",
+      "species": 1
+    },
+    {
+      "label": 34,
+      "breed": "staffordshire_bull_terrier",
+      "species": 2
+    },
+    {
+      "label": 35,
+      "breed": "wheaten_terrier",
+      "species": 2
+    },
+    {
+      "label": 36,
+      "breed": "yorkshire_terrier",
+      "species": 2
+    }
+  ],
+  "preprocess": {
+    "profile": "imagenet",
+    "size": 224,
+    "eval_resize": 256,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "train_crop_scale": [
+      0.5,
+      1.0
+    ],
+    "train_crop_ratio": [
+      0.75,
+      1.3333333333333333
+    ],
+    "flip_probability": 0.5,
+    "train_interpolation": "bicubic",
+    "eval_interpolation": "bilinear",
+    "antialias": true,
+    "alpha_background": "white",
+    "exif_transpose": true
+  },
+  "data_variant": "delete_11",
+  "data": {
+    "counts": {
+      "train": 2914,
+      "val": 730,
+      "test": 3669
+    },
+    "manifest_sha256": "1cb413bacc3e406a38071e0007bc81a40a7a27a5449c65e37728fd3b1d795bbf",
+    "classes_sha256": "de665063c974c3187391a9f082ebb564f171eb09e10b1d99df10911db2824a16"
+  },
+  "split_seed": 42,
+  "pretrained_weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "pretrained_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "environment": {
+    "python": "3.13.3",
+    "torch": "2.7.0+cu126",
+    "torchvision": "0.22.0+cu126",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4090 D"
+  },
+  "total_parameters": 11195493,
+  "trainable_parameters": 18981,
+  "selection": "minimum validation cross entropy; earliest epoch on ties"
+}

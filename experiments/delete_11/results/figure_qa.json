@@ -1,0 +1,23 @@
+{
+  "intent": "Compare validation learning dynamics and breed-level transfer behavior.",
+  "learning_curves": {
+    "n": "three training seeds, same frozen split",
+    "center": "mean",
+    "band": "sample SD, not confidence interval",
+    "all_epochs_included": true
+  },
+  "breed_scatter": {
+    "n": "all 37 breeds",
+    "seed": 42,
+    "reference_line": "equal accuracy",
+    "all_classes_included": true
+  },
+  "statistical_test": "Tables: exact paired McNemar on 3661 unique test images; one prespecified comparison, no multiplicity correction.",
+  "source_traceability": [
+    "results/figure_learning_source.csv",
+    "results/per_class_seed42.csv"
+  ],
+  "exports": "vector PDF with embedded TrueType fonts and 300 dpi PNG",
+  "style_source": "LineTrend inspected; param inheritance because fixed unequal-duration histories do not match five-step asset.",
+  "rendered_visual_review": "pending"
+}

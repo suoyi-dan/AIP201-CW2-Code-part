@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.896429544835105,
+  "macro_f1": 0.8960412509730513,
+  "species_accuracy": {
+    "cat": 0.8300929839391378,
+    "dog": 0.9279967819790829
+  },
+  "n_test": 3669,
+  "checkpoint_sha256": "7f039877fa43677267741d181a885b7b151dab214fb4b7df613ea7e74ff353d9",
+  "method": "frozen",
+  "seed": 42,
+  "evaluation_device": "cpu"
+}

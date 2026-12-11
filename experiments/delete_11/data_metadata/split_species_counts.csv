@@ -1,0 +1,4 @@
+﻿split,cat,dog
+train,939,1975
+val,235,495
+test,1183,2486
