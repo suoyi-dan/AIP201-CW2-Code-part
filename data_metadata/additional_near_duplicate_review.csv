@@ -1,0 +1,4 @@
+﻿name,reference,phash_distance,reference_official_split,decision,evidence
+Egyptian_Mau_139,Egyptian_Mau_7,0,test,same_source_photo,"matching subject pose, composition and background; encoding/size variation"
+Egyptian_Mau_167,Egyptian_Mau_3,0,test,same_source_photo,"matching subject pose, composition and background; encoding/size variation"
+Siamese_203,Siamese_196,0,trainval,same_source_photo,"matching subject pose, composition and background; encoding/size variation"

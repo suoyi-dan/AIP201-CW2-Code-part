@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "train": 2922,
+    "val": 730,
+    "test": 3669
+  },
+  "manifest_sha256": "3e705cee239eb159d28ac6f12872f046ab67de125a32645348c00d5cf6fa2b95",
+  "classes_sha256": "de665063c974c3187391a9f082ebb564f171eb09e10b1d99df10911db2824a16",
+  "source_archives": {
+    "images.tar.gz": {
+      "bytes": 791918971,
+      "sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d"
+    },
+    "annotations.tar.gz": {
+      "bytes": 19173078,
+      "sha256": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91"
+    }
+  }
+}

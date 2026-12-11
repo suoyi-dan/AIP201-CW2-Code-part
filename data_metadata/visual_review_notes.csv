@@ -1,0 +1,3 @@
+﻿name,finding,decision,reason
+Egyptian_Mau_14,nonphotographic_render_or_figurine_candidate,retain_and_flag,"Visual appearance resembles a rendered/model cat; label correctness and exclusion need an explicit task policy, not automatic deletion."
+newfoundland_160;newfoundland_161,same_subject_series,keep_both_same_split_group,Different pose/view; not confirmed identical source photo. Keep related series in one split.
