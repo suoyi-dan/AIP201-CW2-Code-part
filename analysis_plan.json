@@ -1,0 +1,18 @@
+{
+  "data_variant": "keep_11",
+  "split_seed": 42,
+  "training_seeds": [42, 43, 44],
+  "architecture": "Matched ResNet-18, global average pooling and Linear(512,37)",
+  "training_budget": {"scratch_epochs": 60, "frozen_epochs": 30},
+  "checkpoint_selection": "Minimum validation cross entropy; earliest epoch on ties",
+  "primary_descriptive_metrics": ["full-test accuracy", "full-test macro-F1"],
+  "primary_pair_for_inference": "scratch_seed42 versus frozen_seed42",
+  "significance_test": "Two-sided exact McNemar on 3661 unique-photo test observations",
+  "confidence_interval": "10000 paired resamples of full-test source-photo groups, RNG seed 2026",
+  "multiple_comparisons": "One prespecified primary hypothesis; subgroup and per-breed analyses descriptive",
+  "sensitivity": "Recompute accuracy and macro-F1 on the 3661-image deduplicated test manifest",
+  "error_audit": "20 frozen_seed42 errors: 10 cats and 10 dogs, evenly spaced confidence ranks; genuine visual review and one category per case",
+  "prototypes": "Derived from training features only with deterministic evaluation preprocessing",
+  "submission_checkpoint": "Seed 42 from each method, selected within run by validation loss, never by test ranking",
+  "test_based_retuning": false
+}

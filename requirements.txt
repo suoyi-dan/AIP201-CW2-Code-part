@@ -1,0 +1,11 @@
+# Tested on Python 3.13 with the existing CUDA 12.6 PyTorch installation.
+# Select a CUDA/CPU wheel appropriate for your machine when installing PyTorch.
+torch==2.7.0
+torchvision==0.22.0
+numpy>=2.1,<3
+Pillow>=11,<13
+matplotlib>=3.9,<4
+nbconvert>=7,<8
+ipykernel>=6,<8
+jupyter-client>=8.10,<9
+scipy>=1.15,<2

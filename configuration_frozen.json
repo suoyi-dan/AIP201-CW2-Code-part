@@ -1,0 +1,20 @@
+{
+  "frozen_at_utc": "2026-12-09T09:39:24.891611+00:00",
+  "decision": "Retain the original prespecified training recipe for all three seeds.",
+  "basis": "Validation learning and finite-loss checks from seed42; scratch completed, frozen pilot learns well within its fixed 30-epoch budget.",
+  "changes_from_initial_plan": [],
+  "test_predictions_inspected": false,
+  "scratch_epochs": 60,
+  "frozen_epochs": 30,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "split_seed": 42,
+  "submission_seed": 42,
+  "data_variant": "keep_11"
+}
